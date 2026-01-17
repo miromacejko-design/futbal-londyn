@@ -1,0 +1,167 @@
+﻿<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futbalový víkend v Londýne | Zaži Premier League naživo</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #e30613; /* Farba FutbalTour */
+            --secondary-color: #1a1a1a;
+            --accent-color: #ffcc00;
+            --text-light: #ffffff;
+            --text-dark: #333333;
+            --bg-gray: #f4f4f4;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: var(--text-dark); background-color: var(--bg-gray); }
+
+        /* Header & Hero */
+        header { 
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--text-light);
+            padding: 20px;
+        }
+
+        h1 { font-size: 3rem; margin-bottom: 1rem; text-transform: uppercase; }
+        p.hero-sub { font-size: 1.5rem; margin-bottom: 2rem; max-width: 800px; }
+
+        .btn-cta {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 15px 35px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2rem;
+            border-radius: 50px;
+            transition: transform 0.3s, background-color 0.3s;
+        }
+        .btn-cta:hover { background-color: #b3050f; transform: scale(1.05); }
+
+        /* Section Styling */
+        section { padding: 60px 20px; max-width: 1100px; margin: 0 auto; }
+        .section-title { text-align: center; margin-bottom: 40px; font-size: 2rem; color: var(--secondary-color); }
+
+        /* Features */
+        .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }
+        .feature-card { background: white; padding: 30px; border-radius: 10px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        .feature-card i { font-size: 3rem; color: var(--primary-color); margin-bottom: 15px; }
+
+        /* Match Grid */
+        .match-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .match-card { background: white; border-radius: 10px; overflow: hidden; border: 1px solid #ddd; transition: 0.3s; }
+        .match-card:hover { box-shadow: 0 10px 20px rgba(0,0,0,0.15); }
+        .match-img { width: 100%; height: 180px; object-fit: cover; }
+        .match-info { padding: 20px; text-align: center; }
+        .match-info h3 { margin-bottom: 10px; }
+        .btn-small { 
+            display: inline-block;
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+        .btn-small:hover { background-color: var(--primary-color); }
+
+        /* Trust Banner */
+        .trust-banner { background-color: var(--secondary-color); color: white; text-align: center; padding: 40px 20px; }
+
+        footer { text-align: center; padding: 30px; background: #222; color: #888; font-size: 0.9rem; }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2rem; }
+            p.hero-sub { font-size: 1.1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Futbalový Londýn ťa volá!</h1>
+        <p class="hero-sub">Zažite atmosféru Premier League s najlepšou futbalovou cestovkou na Slovensku.</p>
+        <a href="VÁŠ_AFFILIATE_ODKAZ" class="btn-cta">Zobraziť ponuku zájazdov</a>
+    </header>
+
+    <section id="features">
+        <h2 class="section-title">Prečo ísť s nami?</h2>
+        <div class="features">
+            <div class="feature-card">
+                <i class="fas fa-ticket-alt"></i>
+                <h3>Garantované lístky</h3>
+                <p>Oficiálne vstupenky a miesta vedľa seba sú u nás samozrejmosťou.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-plane"></i>
+                <h3>Kompletný servis</h3>
+                <p>Letenky, ubytovanie a transfery. Vy sa staráte len o fandenie.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-user-tie"></i>
+                <h3>Skúsení delegáti</h3>
+                <p>Naši sprievodcovia poznajú Londýn aj štadióny ako vlastnú dlaň.</p>
+            </div>
+        </div>
+    </section>
+
+    <section style="background-color: white;">
+        <h2 class="section-title">Populárne tímy v Londýne</h2>
+        <div class="match-grid">
+            <div class="match-card">
+                <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Arsenal" class="match-img">
+                <div class="match-info">
+                    <h3>Arsenal Londýn</h3>
+                    <p>Užite si ofenzívny futbal na Emirates Stadium.</p>
+                    <a href="VÁŠ_AFFILIATE_ODKAZ" class="btn-small">Pozrieť termíny</a>
+                </div>
+            </div>
+            <div class="match-card">
+                <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Chelsea" class="match-img">
+                <div class="match-info">
+                    <h3>Chelsea FC</h3>
+                    <p>Navštívte legendárny štadión Stamford Bridge.</p>
+                    <a href="VÁŠ_AFFILIATE_ODKAZ" class="btn-small">Pozrieť termíny</a>
+                </div>
+            </div>
+            <div class="match-card">
+                <img src="https://images.unsplash.com/photo-1599326448391-6c4491743b20?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Tottenham" class="match-img">
+                <div class="match-info">
+                    <h3>Tottenham Hotspur</h3>
+                    <p>Zažite najmodernejší štadión v celej Európe.</p>
+                    <a href="VÁŠ_AFFILIATE_ODKAZ" class="btn-small">Pozrieť termíny</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="trust-banner">
+        <h2>Sme oficiálnym partnerom FutbalTour.sk</h2>
+        <p>Viac ako 15 rokov skúseností a tisíce spokojných fanúšikov.</p>
+    </div>
+
+    <section>
+        <div style="text-align: center;">
+            <h2 class="section-title">Nenechajte si ujsť tento zážitok</h2>
+            <p style="margin-bottom: 20px;">Lístky na Premier League miznú rýchlo. Rezervujte si svoje miesto ešte dnes.</p>
+            <a href="VÁŠ_AFFILIATE_ODKAZ" class="btn-cta">Chcem ísť na futbal!</a>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2024 Futbalový Fanúšik. Tento web je súčasťou affiliate programu FutbalTour.sk.
+    </footer>
+
+</body>
+</html>
